@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Movie Trailer | Vzm Studios</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell details-page-shell">
+    <header class="main-header details-header">
+      <div class="brand-panel">
+        <div class="logo">Vzm Studios</div>
+      </div>
+      <a href="./index.html" class="secondary-btn">Back to Home</a>
+    </header>
+
+    <main class="details-modal glass-card">
+      <div class="modal-header">
+        <div>
+          <h2 id="movieTitle">Loading...</h2>
+          <p id="movieTagline">Your sample trailer will start automatically.</p>
+        </div>
+        <a href="./index.html" class="secondary-btn">Return</a>
+      </div>
+
+      <div id="detailsContent" class="details-content">
+        <div class="details-poster">
+          <img id="moviePoster" src="" alt="Movie poster">
+          <div class="video-cta">
+            <span>Sample Trailer</span>
+            <span class="pill" id="videoStatus">Ready to play</span>
+          </div>
+        </div>
+
+        <div class="details-info">
+          <div class="video-player-wrap">
+            <iframe
+              id="embeddedTrailer"
+              title="Movie trailer"
+              loading="lazy"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen
+            ></iframe>
+          </div>
+
+          <div class="details-meta">
+            <span class="pill" id="movieYear"></span>
+            <span class="pill" id="movieGenre"></span>
+            <span class="pill" id="movieLanguage"></span>
+            <span class="pill" id="movieRating"></span>
+          </div>
+
+          <div class="movie-description">
+            <h3>Synopsis</h3>
+            <p id="movieSynopsis"></p>
+          </div>
+
+          <div class="detail-actions">
+            <button id="muteButton" class="secondary-btn">Unmute</button>
+            <a id="openTrailerBtn" class="primary-btn" target="_blank" rel="noopener noreferrer">Open in new tab</a>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

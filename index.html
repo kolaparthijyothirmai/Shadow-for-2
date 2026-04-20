@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vzm Studios</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="splashScreen" class="splash-screen">
+    <div class="splash-content">
+      <img class="splash-logo" src="assets/branding/vzm-studios.svg" alt="Vzm Studios logo">
+      <h1 class="splash-title">Vzm Studios</h1>
+    </div>
+  </div>
+
+  <div class="app-shell hidden-on-load">
+    <header class="main-header">
+      <div class="brand-panel">
+        <div class="logo">Vzm Studios</div>
+        <button id="themeToggle" class="control-btn" aria-label="Toggle theme">Light</button>
+      </div>
+
+      <div class="search-panel glass-card">
+        <div class="search-input-wrap">
+          <input id="searchInput" type="search" placeholder="Search platforms..." autocomplete="off">
+        </div>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <section class="hero-panel glass-card">
+        <div class="hero-copy">
+          <div class="eyebrow">Vzm Studios</div>
+          <h1>Stream the latest OTT platforms</h1>
+          <p>Explore top streaming services and browse featured movie trailers in one place.</p>
+          <div class="hero-actions">
+            <span class="hero-tag">Curated platform and movie dashboard</span>
+          </div>
+        </div>
+        <div class="hero-overlay"></div>
+      </section>
+
+      <section class="platforms-section">
+        <div class="section-header">
+          <h2>Popular Streaming Platforms</h2>
+          <p>Choose your entertainment gateway</p>
+        </div>
+        <div id="platformsGrid" class="platforms-grid"></div>
+      </section>
+
+      <section class="movies-section">
+        <div class="section-header">
+          <h2>Featured Releases</h2>
+          <p>Scroll right to discover hand-picked movie trailers.</p>
+        </div>
+        <div id="moviesSlider" class="slider"></div>
+      </section>
+
+      <section class="more-movies-section">
+        <div class="section-header">
+          <h2>More Movies to Explore</h2>
+          <p>Scroll down to browse a broader poster collection.</p>
+        </div>
+        <div id="moreMoviesList" class="more-movies-list"></div>
+      </section>
+    </main>
+  </div>
+
+  <div id="platformModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="platformTitle">
+    <div class="modal-backdrop"></div>
+    <div class="modal-content platform-modal glass-card">
+      <div class="modal-header">
+        <div>
+          <h2 id="platformTitle">Platform Details</h2>
+          <p id="platformSubtitle"></p>
+        </div>
+        <button id="closePlatformModal" class="close-btn" aria-label="Close">x</button>
+      </div>
+      <div class="platform-details">
+        <div class="platform-logo-large">
+          <div id="platformLogoLarge" class="logo-placeholder-large"></div>
+        </div>
+        <div class="platform-info">
+          <p id="platformDescription"></p>
+          <div class="platform-features">
+            <span class="feature-tag">4K Streaming</span>
+            <span class="feature-tag">Offline Downloads</span>
+            <span class="feature-tag">Multiple Devices</span>
+          </div>
+          <div class="platform-pricing">
+            <div class="price">Rs 499/month</div>
+            <button id="subscribeBtn" class="primary-btn">Subscribe Now</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="floatingAds" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="adsTitle">
+    <div class="modal-backdrop"></div>
+    <div class="modal-content ads-modal glass-card">
+      <div class="modal-header">
+        <div>
+          <h2 id="adsTitle">Featured Movies</h2>
+          <p>Check out these highlighted movies.</p>
+        </div>
+        <button id="closeAds" class="close-btn" aria-label="Close">x</button>
+      </div>
+      <div id="adsMoviesGrid" class="ads-movies-grid"></div>
+    </div>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
